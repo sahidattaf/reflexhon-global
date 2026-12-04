@@ -31,3 +31,7 @@ build/
 # Test coverage
 coverage/
 .nyc_output/
+
+# Local Cloudflare/wrangler dev state and stray git files
+.wrangler/
+FETCH_HEAD
